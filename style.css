@@ -1,0 +1,51 @@
+@font-face {
+    font-family: tit;
+    src: url(njnaruto.ttf);
+}
+body{
+    background-image: url(https://preview.redd.it/tgnsv8fsxe261.jpg?width=1080&crop=smart&auto=webp&s=80b32f3fc708ff1d2d4a6106448969620ca747e9);
+    background-size: 100%;
+}
+* div{
+    background-image: url(https://thumbs.dreamstime.com/b/textura-de-papel-velha-107380992.jpg);
+    background-size: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 1000px;
+    margin: auto;
+    height: 1700px;
+}
+h1{
+    font-family:tit;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP0xD9Ok3DQZdVQFxCZT9_uS0u6cDnzWuQcA&s);
+    width: 800px;
+    height: 50px;
+    margin: auto;
+    padding-top: 15px;
+}
+h2{
+    font-family: tit;
+    font-size: 30px;
+    padding-top: 10px;
+    color: rgb(0, 0, 0);
+    background-image: url();
+}
+label{
+    font-family: tit;
+    color: rgb(0, 0, 0);
+}
+button{
+    font-family: tit;
+    
+}
+#resultado{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP0xD9Ok3DQZdVQFxCZT9_uS0u6cDnzWuQcA&s);
+    width: 600px;
+    height: 100px;
+    padding-top: 35px;
+    text-align: center;
+}

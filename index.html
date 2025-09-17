@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual personagem do Naruto você seria?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>QUAL PERSONAGEM DO NARUTO VOCE SERIA?</h1>
+
+<div id="pergunta1">
+        <h2>Qual sua cor favorita?</h2>
+        <input type="radio" name="p1" value="naruto" id="a1"><label for="a1">Laranja.</label><br>
+        <input type="radio" name="p1" value="sasuke" id="a2"><label for="a2">Azul.</label><br>
+        <input type="radio" name="p1" value="sakura" id="a3"><label for="a3">Rosa.</label><br>
+        <input type="radio" name="p1" value="lee" id="a4"><label for="a4">Verde.</label><br>
+
+        <h2>Qual seu animal favorito?</h2>
+        <input type="radio" name="p2" value="naruto" id="b1"><label for="b1">Sapo.</label><br>
+        <input type="radio" name="p2" value="orochimaru" id="b2"><label for="b2">Cobra.</label><br>
+        <input type="radio" name="p2" value="tsunade" id="b3"><label for="b3">Lesma.</label><br>
+        <input type="radio" name="p2" value="neji" id="b4"><label for="b4">Tartaruga.</label><br>
+
+        <h2>Qual sua personalidade?</h2>
+        <input type="radio" name="p3" value="naruto" id="c1"><label for="c1">Brincalhão.</label><br>
+        <input type="radio" name="p3" value="sasuke" id="c2"><label for="c2">Quieto.</label><br>
+        <input type="radio" name="p3" value="sakura" id="c3"><label for="c3">Carismatico.</label><br>
+        <input type="radio" name="p3" value="gaara" id="c4"><label for="c4">Bravo.</label><br>
+
+        <h2>Em uma guerra, você iria escolher qual funcao?</h2>
+        <input type="radio" name="p4" value="naruto" id="d1"><label for="d1">Lider.</label><br>
+        <input type="radio" name="p4" value="shikamaru" id="d2"><label for="d2">Flanco.</label><br>
+        <input type="radio" name="p4" value="sakura" id="d3"><label for="d3">Suporte.</label><br>
+        <input type="radio" name="p4" value="lee" id="d4"><label for="d4">Guerreiro.</label><br>
+
+        <h2>Qual sua motivação de vida?</h2>
+        <input type="radio" name="p5" value="naruto" id="e1"><label for="e1">Realizar seu sonho.</label><br>
+        <input type="radio" name="p5" value="orochimaru" id="e2"><label for="e2">Conhecimento.</label><br>
+        <input type="radio" name="p5" value="tsunade" id="e3"><label for="e3">Ajudar os outros.</label><br>
+        <input type="radio" name="p5" value="rocklee" id="e4"><label for="e4">Ser sempre sua melhor versao.</label><br>
+
+        <br>
+        <button onclick="verResultado()">Ver Resultado</button>
+        <h2 id="resultado"></h2>
+
+
+    <script>
+        function verResultado() {
+            const respostas = document.querySelectorAll("input[type=radio]:checked");
+            if (respostas.length < 5) {
+                document.getElementById("resultado").innerText = "⚠️ Responda todas as perguntas!";
+                return;
+            }
+
+            // Conta as escolhas
+            let contagem = {};
+            respostas.forEach(r => {
+                contagem[r.value] = (contagem[r.value] || 0) + 1;
+            });
+
+            // Pega o personagem mais escolhido
+            let personagem = Object.keys(contagem).reduce((a, b) => contagem[a] > contagem[b] ? a : b);
+
+            let nomes = {
+                naruto: "Naruto Uzumaki 🍜",
+                sasuke: "Sasuke Uchiha 🔥",
+                sakura: "Sakura Haruno 🌸",
+                lee: "Rock Lee 💪",
+                gaara: "Gaara 🏜️",
+                shikamaru: "Shikamaru Nara ♟️",
+                orochimaru: "Orochimaru 🐍",
+                tsunade: "Tsunade 💕",
+                neji: "Neji Hyuuga 👁️"
+            };
+
+            document.getElementById("resultado").innerText = "Você seria: " + (nomes[personagem] || "um ninja misterioso!");
+        }
+    </script>
+</div>
+</body>
+</html>
